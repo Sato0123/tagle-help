@@ -1,0 +1,18 @@
+# サイドバーの並び。上から順に「前へ / 次へ」もこの順でたどる。
+# url は baseurl を除いたページのパス（what-is-tagle.md → /what-is-tagle.html）
+- title: はじめに
+  pages:
+    - title: What is Tagle
+      url: /what-is-tagle.html
+    - title: Tagle tutorial
+      url: /tutorial.html
+- title: リファレンス
+  pages:
+    - title: 使い方
+      url: /usage.html
+    - title: よくある質問・困ったとき
+      url: /faq.html
+- title: その他
+  pages:
+    - title: プライバシーポリシー
+      url: /privacy-policy.html

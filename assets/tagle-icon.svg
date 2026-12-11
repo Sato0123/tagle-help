@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Tagle のアイコン（原本）。48px / 128px の PNG はこれを元に書き出す。
+  書き出し: npm run icons  (scripts/icon/build-icons.js)
+
+  絵は「傾けた # の枡目に T A G を置いた形」。
+  - # は中心 (64,64) を軸に 14 度傾ける。縦棒はさらに 10.5 度寝かせる（# の字形）
+  - 文字は傾けず、skewX(-9.5) だけ掛ける（横線は水平のまま、縦線が前傾する）
+  小さいサイズ（16px / 32px）は文字が潰れるため icons/tagle-icon-small.svg を使う。
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>Tagle</title>
+
+  <rect x="6" y="6" width="116" height="116" rx="8" fill="#101828"/>
+
+  <g fill="#ffffff">
+    <!-- # -->
+    <g transform="rotate(14 64 64)">
+      <rect x="17" y="48.1" width="94" height="2.6"/>
+      <rect x="17" y="77.3" width="94" height="2.6"/>
+      <g transform="rotate(10.5 64 64)">
+        <rect x="47.46" y="20.5" width="2.6" height="87"/>
+        <rect x="77.94" y="20.5" width="2.6" height="87"/>
+      </g>
+    </g>
+
+    <!-- T -->
+    <g transform="translate(39.8 39.5) skewX(-9.5)">
+      <path d="M0 -17.6H14.7V-14.4H9.15V0H5.55V-14.4H0Z"/>
+    </g>
+
+    <!-- A -->
+    <g transform="translate(56.7 71.3) skewX(-9.5)">
+      <path d="M0 0L4.83 -17.8H11.33L16.6 0H12L10.7 -4.4H5.69L4.5 0Z
+               M6.43 -7.1H9.9L8.09 -13.22Z"/>
+    </g>
+
+    <!-- G -->
+    <g transform="translate(83.5 96.2) skewX(-9.5)">
+      <path d="M8.516 -1.2A8.6 8.6 0 1 1 6.588 -5.528L3.754 -3.15A4.9 4.9 0 1 0 4.517 1.899H0.8V-1.2Z"/>
+    </g>
+  </g>
+</svg>

@@ -1,5 +1,27 @@
 # GitHub Pages（Jekyll）の設定。公開先は https://sato0123.github.io/tagle-help/
 # このフォルダは Sato0123/Tagle の help/ が正本。公開用リポジトリ側を直接直さないこと
-title: Tagle ヘルプ
+title: Tagle Docs
 description: ブックマークをフォルダ階層とタグで整理する Chrome 拡張機能 Tagle の使い方
 lang: ja
+# 公開用リポジトリ（Sato0123/tagle-help）のプロジェクトページとして公開されるため
+baseurl: /tagle-help
+repository_url: https://github.com/Sato0123/Tagle
+
+# すべてのページを docs レイアウト（左にサイドバー・右に目次）で描く。
+# front matter の無い Markdown（docs/privacy-policy.md のコピーなど）にも効く
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: docs
+
+# レイアウト・サイドバーの並びは _layouts/docs.html と _data/nav.yml
+
+# GitHub Pages では既定で有効なものだが、手元で `jekyll build` したときも同じ結果になるよう明示する
+# - optional-front-matter: front matter の無い .md（privacy-policy.md など）もページにする
+# - relative-links: 本文の [リンク](usage.md) を usage.html へ書き換える
+# - titles-from-headings: front matter の無いページの title を最初の見出しから取る
+plugins:
+  - jekyll-optional-front-matter
+  - jekyll-relative-links
+  - jekyll-titles-from-headings
