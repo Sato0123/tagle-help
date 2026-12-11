@@ -8,7 +8,14 @@ description: Tagle の機能を、保存する・探す・整理する・設定�
 Tagle の機能を、使う順にひとつずつ紹介します。
 {: .lead}
 
-まだ入れていなければ、[Releases](https://github.com/Sato0123/Tagle/releases/latest) の zip を展開し、`chrome://extensions` の「パッケージ化されていない拡張機能を読み込む」から読み込んでください（右上の「デベロッパーモード」をオンにすると出ます）。
+> **Tagle はいま開発中です**
+>
+> Chrome ウェブストアにはまだ公開していないため、いまは次の手順で入れます。公開したら、ストアから入れられるようになります。
+>
+> 1. [Releases](https://github.com/Sato0123/Tagle/releases/latest) の zip をダウンロードして展開する
+> 2. `chrome://extensions` を開き、右上の「デベロッパーモード」をオンにする
+> 3. 「パッケージ化されていない拡張機能を読み込む」で、展開したフォルダを選ぶ
+{: .pitfall}
 
 ## 保存する {#save}
 
