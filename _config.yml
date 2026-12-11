@@ -1,0 +1,5 @@
+# GitHub Pages（Jekyll）の設定。公開先は https://sato0123.github.io/tagle-help/
+# このフォルダは Sato0123/Tagle の help/ が正本。公開用リポジトリ側を直接直さないこと
+title: Tagle ヘルプ
+description: ブックマークをフォルダ階層とタグで整理する Chrome 拡張機能 Tagle の使い方
+lang: ja
